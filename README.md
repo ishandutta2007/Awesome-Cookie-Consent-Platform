@@ -29,6 +29,7 @@ Below is a **curated list** of notable platforms and their open-source equivalen
 | **[Iubenda](https://www.iubenda.com/)** | Privacy and cookie compliance solution with policy generation and consent management. | Free; Essentials from ~€5/mo; Advanced (mid-tier); Ultimate up to ~€80/mo | ✅ Free: 1 website, limited pageviews, Iubenda branding |
 | **[Termly](https://termly.io/)** | User-friendly CMP with auto cookie scanning and legal policy generators. | Free; Starter from ~$10/mo (annual); Pro+ from ~$15/mo (annual); Agency (custom) | ✅ Free: 1 website, 10,000 banner views/mo, quarterly scans, Termly watermark |
 | **[Crownpeak](https://www.crownpeak.com/)** | Enterprise consent and tag governance platform (part of broader DXM suite). | Standard (custom); Enterprise (custom) — contact sales | ❌ No free tier |
+| **[TrustConsent](https://www.trustcomponent.com/en/products/consent)** | EU-hosted cookie banners, script controls, site scans and consent records. | Free; Solo €9/mo; Team €39/mo; Enterprise from €99/mo, excl. VAT | ✅ Free: 1 domain, 5,000 banner views/mo |
 | **[Complianz](https://complianz.io/)** | Popular WordPress-focused cookie consent plugin with compliance templates. | Free; Personal $59/yr (1 site); Professional $179/yr (5 sites); Agency $399/yr (25 sites) | ✅ Free WP plugin: unlimited sites, basic banner & scanning, no geo-detection/consent logging |
 
 ## 🔓 Open-Source Software 💻
